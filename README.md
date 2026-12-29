@@ -1,10 +1,12 @@
 # Crazyflie Racing
 
-I trained a simulated Crazyflie to fly through eight moving gates. For 1.6 seconds the camera goes black. The drone still has to turn toward where the next gate will be when it gets there.
+I trained a Crazyflie to race through eight moving gates in MuJoCo. The controller predicts where each gate will be when the drone reaches it, then learns when to accelerate or brake.
 
-[Race video](Race.mp4) · [Onboard view](Onboard.mp4) · [Training code](docs/training.md) · [Results](Results.csv) · [Checkpoints and data](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/tag/v1.0.0)
+https://github.com/user-attachments/assets/17551697-0da6-4f10-bb47-c2155f07265a
 
-[![A simulated Crazyflie approaching the predicted gate crossing](race.webp)](Race.mp4)
+Same course, same controller. The first lap took 6.295 s with continuous vision. I switched the camera off for 1.6 s in the second lap, which took 7.025 s. The blue circle marks the predicted gate position at crossing.
+
+[1080p video](Racing.mp4) · [Training code](docs/training.md) · [Results](Results.csv) · [Checkpoints and data](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/tag/v1.0.0)
 
 ## Run it
 
@@ -32,14 +34,18 @@ I trained the actor with gradients through the flight model and a learned cost d
 
 ## Speed and reliability
 
-The gates moved sideways at up to 2 m/s. I matched the initial states, wind and blackout across 2,048 held-out courses and five fits per method. Each row has 10,240 starts.
+I tested each controller on 2,048 unseen courses with five training seeds. The gates moved at up to 2 m/s. With continuous vision, my controller finished 10,238 of 10,240 starts. For the comparison below, I cut the camera for 1.6 s and matched starting states, wind and camera timing across all six controllers.
 
-| Controller | Finishes | Failures | Time to finish 90% |
-| --- | ---: | ---: | ---: |
-| Joint, Table IV | 10,237 | 3 | 7.825 s |
-| Joint + learned pace | 10,233 | 7 | 7.630 s |
+| Controller | Finishes / 10,240 | Time to finish 90% |
+| --- | ---: | ---: |
+| **Joint + pace (ours)** | 10,233 | 7.630 s |
+| Previous controller | 10,237 | 7.825 s |
+| BPTT + pace | 10,233 | 7.635 s |
+| PPO + pace | 10,235 | 7.705 s |
+| DreamerV3 residual | 9,770 | 8.500 s |
+| MPC | 9,685 | 9.300 s |
 
-Learned pace saved **209 ms** on the 10,230 shared finishes (95% bootstrap interval 184–233 ms). It finished 282 more races by eight seconds and failed four more overall. Turning pace off cleared the most gates. The [full comparison](Results.csv) includes PPO, BPTT, MPC and a DreamerV3 residual policy.
+On the 10,230 flights both versions finished, **Joint + pace** averaged 209 ms faster than my previous controller (95% bootstrap interval 184–233 ms). It finished 282 more races within eight seconds and four fewer overall. The 21 ms lead over BPTT + pace was inconclusive (95% interval from 8 ms slower to 53 ms faster).
 
 All flights are simulated. MuJoCo supplies the vehicle state, a gate counter and labeled pixels. I score clearance with a 10 cm margin. The [Cyberwave export](cyberwave/PLAYGROUND.md) replays poses and has only been checked locally.
 
