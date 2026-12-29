@@ -1,0 +1,42 @@
+{
+ "count": 3571,
+ "nontrivial": 3019,
+ "meanBySignMs": [
+  -25.094295501708984,
+  14.982158660888672
+ ],
+ "zero": {
+  "absoluteMs": 32.453468322753906,
+  "loss": 0.45356228947639465,
+  "correct": 0
+ },
+ "constant": {
+  "absoluteMs": 30.004680633544922,
+  "loss": 0.37597566843032837,
+  "correct": 2199
+ },
+ "learned": {
+  "absoluteMs": 27.368207931518555,
+  "loss": 0.32216760516166687,
+  "correct": 2316
+ },
+ "selected": 1600,
+ "train": 14605,
+ "params": 14114,
+ "seconds": 474.733042100037,
+ "cpu": 447.96875,
+ "utc": "2026-12-28T06:51:51.789249+00:00",
+ "actor": "motion",
+ "seed": 63,
+ "steps": 1600,
+ "batch": 256,
+ "training": "b64aa27cb1765c3068ca671b97ba04e7179a694f221c90cb87364246a702c704",
+ "branch": "3d429a282cba02baf93faf5394bda4330fc49203728cc0cedf8b072757442783",
+ "sha": {
+  "collect.csv": "f350a55e908456c2a416a10780eaf6c56f09299580f971e5e527f63d454c42e3",
+  "loss.csv": "d74d7a0788534f3620703c059ad0173095409ad4ba5073b222fe85602a2bcbd0",
+  "selected.pt": "944bd1b9fe21e8c022e8b7343b943b2626dad957a3889ee8ffb0c09baf732410",
+  "stop.pt": "9ba883c70029d3c49339feb1b1a4ea4f3079394f13cd3e24c38bc4474dcc7c50",
+  "train.pt": "b7bd887bc125634c54af664771a9b3ffe8f9500a796827d86f2312c22fbb456e"
+ }
+}

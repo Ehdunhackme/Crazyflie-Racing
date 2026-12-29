@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.dll
+*.so
+.venv/
+lab/*.html
+/fit/selected.pt
+/fit/loss.csv
+/fit/report.json
+/fit/fit/
+/learned/
+node_modules/
+/diagram/output/
+*.dylib
+.env
+.env.*

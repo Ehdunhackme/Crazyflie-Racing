@@ -1,0 +1,223 @@
+{
+ "settings": {
+  "pulse": {
+   "pulse": {
+    "actor": "joint",
+    "source": "guarded",
+    "forward": "learned",
+    "room": true,
+    "turn": true
+   }
+  },
+  "motion": {
+   "pulse": {
+    "actor": "motion",
+    "source": "guarded",
+    "forward": "learned",
+    "room": true,
+    "turn": true
+   }
+  },
+  "policy": {
+   "pulse": {
+    "actor": "policy",
+    "source": "guarded",
+    "forward": "learned",
+    "room": true,
+    "turn": true
+   }
+  },
+  "old": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "oldmotion": {
+   "new": {
+    "actor": "motion",
+    "observer": "learned",
+    "lag": -1,
+    "factor": 1.0,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": false,
+    "guard": false
+   }
+  },
+  "oldpolicy": {
+   "new": {
+    "actor": "policy",
+    "observer": "learned",
+    "lag": -1,
+    "factor": 1.0,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": false,
+    "guard": false
+   }
+  },
+  "mpc": {
+   "earlier": "mpc"
+  },
+  "reliable": {
+   "earlier": "reliable"
+  },
+  "ppoactor": {
+   "earlier": "ppoactor"
+  },
+  "bpttactor": {
+   "earlier": "bpttactor"
+  },
+  "jointactor": {
+   "earlier": "jointactor"
+  },
+  "nopulse": {
+   "pulse": {
+    "actor": "joint",
+    "source": "guarded",
+    "forward": "off",
+    "room": false,
+    "turn": true
+   }
+  },
+  "fixed": {
+   "pulse": {
+    "actor": "joint",
+    "source": "guarded",
+    "forward": "fixed",
+    "room": true,
+    "turn": true
+   }
+  },
+  "positive": {
+   "pulse": {
+    "actor": "joint",
+    "source": "guarded",
+    "forward": "positive",
+    "room": true,
+    "turn": true
+   }
+  },
+  "pace": {
+   "pulse": {
+    "actor": "joint",
+    "source": "guarded",
+    "forward": "learned",
+    "room": false,
+    "turn": false
+   }
+  },
+  "room": {
+   "pulse": {
+    "actor": "joint",
+    "source": "guarded",
+    "forward": "learned",
+    "room": true,
+    "turn": false
+   }
+  },
+  "turn": {
+   "pulse": {
+    "actor": "joint",
+    "source": "guarded",
+    "forward": "learned",
+    "room": false,
+    "turn": true
+   }
+  },
+  "both": {
+   "pulse": {
+    "actor": "joint",
+    "source": "guarded",
+    "forward": "learned",
+    "room": true,
+    "turn": true
+   }
+  },
+  "guarded": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "always": {
+   "pulse": {
+    "actor": "joint",
+    "source": "guarded",
+    "forward": "fixed",
+    "room": false,
+    "turn": false
+   }
+  },
+  "swapmotion": {
+   "pulse": {
+    "actor": "motion",
+    "source": "guarded",
+    "forward": "learned",
+    "room": true,
+    "turn": true
+   }
+  },
+  "swappolicy": {
+   "pulse": {
+    "actor": "policy",
+    "source": "guarded",
+    "forward": "learned",
+    "room": true,
+    "turn": true
+   }
+  },
+  "shared": {
+   "actor": "joint",
+   "observer": "shared",
+   "profile": "common",
+   "weight": 18.0,
+   "pace": "mild"
+  },
+  "sharedmotion": {
+   "actor": "motion",
+   "observer": "shared",
+   "profile": "common",
+   "weight": 18.0,
+   "pace": "mild"
+  },
+  "sharedpolicy": {
+   "actor": "policy",
+   "observer": "shared",
+   "profile": "common",
+   "weight": 18.0,
+   "pace": "normal"
+  },
+  "prev": {
+   "earlier": "previewjoint"
+  },
+  "prevmotion": {
+   "earlier": "motion"
+  },
+  "prevpolicy": {
+   "earlier": "previewpolicy"
+  }
+ },
+ "manifest": "908e8c9d74963c0f33b6f34517ee7a56f7efe382e5a5760b6b1f27133dd5557d"
+}

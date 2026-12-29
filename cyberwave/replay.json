@@ -1,0 +1,18 @@
+{
+  "source": "MuJoCo 200 Hz",
+  "course": 652559464,
+  "policy": 63,
+  "n": 1406,
+  "start": 2.9,
+  "end": 4.5,
+  "home": 3.7,
+  "finish": 7.025,
+  "coordinates": "metres and radians, right handed, Z up, +X forward",
+  "race-twin.zip": "e0ba026002be454e49c17ddb47950b6c0648306f3954988a6119e7b65781d7dc",
+  "joints.csv": "d7fc05e4a4fa912806a2bfd60d5ae9554bbc22e636f14230e87ec16c253ac140",
+  "manifest": "908e8c9d74963c0f33b6f34517ee7a56f7efe382e5a5760b6b1f27133dd5557d",
+  "flight": "99fd7bf2193437ff98bb4a9e0bfd022902ecd2d6595ac5e314754f1a6bb1ec3d",
+  "method": "pulse",
+  "rank": 5117,
+  "finishes": 10233
+}

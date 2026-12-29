@@ -1,0 +1,9 @@
+{
+ "main": "previewjoint",
+ "manifest": "410686a5df1dccca979d5fdcfe4eb2502f94d08ab50a0dbb7d83085465236c39",
+ "choices": {
+  "ours": "previewjoint",
+  "bptt": "motion",
+  "ppo": "previewpolicy"
+ }
+}

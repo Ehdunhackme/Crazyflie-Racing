@@ -1,0 +1,23 @@
+<mujoco model="Sightline / micro quad">
+  <size memory="256K"/>
+  <compiler inertiafromgeom="false"/>
+  <option timestep="0.005" integrator="implicitfast" gravity="0 0 -9.81"/>
+  <worldbody>
+    <geom type="plane" size="6 6 .01" rgba=".08 .12 .15 1"/>
+    <body name="quad" pos="0 0 .018">
+      <freejoint/>
+      <inertial pos="0 0 0" mass="0.027" diaginertia="2.3951e-5 2.3951e-5 3.2347e-5"/>
+      <geom type="box" size=".034 .034 .017" rgba=".14 .16 .20 1"/>
+      <site name="fr" pos=".032 -.032 0" size=".006"/>
+      <site name="fl" pos=".032 .032 0" size=".006"/>
+      <site name="rl" pos="-.032 .032 0" size=".006"/>
+      <site name="rr" pos="-.032 -.032 0" size=".006"/>
+    </body>
+  </worldbody>
+  <actuator>
+    <motor site="fr" gear="0 0 1 0 0 .0059" ctrllimited="true" ctrlrange="0 .115"/>
+    <motor site="fl" gear="0 0 1 0 0 -.0059" ctrllimited="true" ctrlrange="0 .115"/>
+    <motor site="rl" gear="0 0 1 0 0 .0059" ctrllimited="true" ctrlrange="0 .115"/>
+    <motor site="rr" gear="0 0 1 0 0 -.0059" ctrllimited="true" ctrlrange="0 .115"/>
+  </actuator>
+</mujoco>

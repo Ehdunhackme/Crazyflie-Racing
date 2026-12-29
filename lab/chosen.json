@@ -1,0 +1,1061 @@
+{
+ "name": "tabrapid",
+ "settings": {
+  "mix": 0.0,
+  "onset": 0.26,
+  "gain": 0.61,
+  "second": 0.9,
+  "tail": 0.18,
+  "cost": 0.0,
+  "kind": 1,
+  "age": 0.2,
+  "floor": 2.35,
+  "horizon": 2.45,
+  "contraction": 0.82,
+  "anchor_from": 0.12,
+  "anchor_width": 0.3,
+  "anchor_age": 0.3,
+  "anchor_ramp": 0.55,
+  "lateral": 0.68,
+  "miss": 0.3,
+  "saturation": 0.7,
+  "climb": true,
+  "cruise": 2.45,
+  "onset_cruise": 0.36,
+  "final": 0.0,
+  "straight": 0.0,
+  "progress": 0.56,
+  "terminal": 0.72,
+  "slack": 0.38,
+  "caution": 0.7
+ },
+ "order": [
+  "tabrapid",
+  "race",
+  "ceiling",
+  "window",
+  "tabedge",
+  "lookup",
+  "rapid",
+  "tabwindow",
+  "wide",
+  "dtable",
+  "middle",
+  "steady",
+  "edge",
+  "tabwide",
+  "tabrace"
+ ],
+ "arms": {
+  "ceiling": {
+   "overall": {
+    "n": 7680,
+    "passed": 61440,
+    "finished": 7680,
+    "seconds": 7.889224609484275
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.823801757860929
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20480,
+    "finished": 2560,
+    "seconds": 8.020070312730969
+   }
+  },
+  "dtable": {
+   "overall": {
+    "n": 7680,
+    "passed": 61413,
+    "finished": 7670,
+    "seconds": 7.824077575862641
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.77440820382908
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20453,
+    "finished": 2550,
+    "seconds": 7.923805883631987
+   }
+  },
+  "edge": {
+   "overall": {
+    "n": 7680,
+    "passed": 61433,
+    "finished": 7678,
+    "seconds": 7.835649254484144
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40956,
+    "finished": 5119,
+    "seconds": 7.769464737690387
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20477,
+    "finished": 2559,
+    "seconds": 7.9680441515014335
+   }
+  },
+  "lookup": {
+   "overall": {
+    "n": 7680,
+    "passed": 61437,
+    "finished": 7679,
+    "seconds": 7.877561531831921
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.812400392536074
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20477,
+    "finished": 2559,
+    "seconds": 8.007934737457061
+   }
+  },
+  "middle": {
+   "overall": {
+    "n": 7680,
+    "passed": 61405,
+    "finished": 7666,
+    "seconds": 7.767636320344033
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.7242597714066505
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20445,
+    "finished": 2546,
+    "seconds": 7.854866458034291
+   }
+  },
+  "race": {
+   "overall": {
+    "n": 7680,
+    "passed": 61440,
+    "finished": 7680,
+    "seconds": 7.7444876315072175
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.675402342993766
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20480,
+    "finished": 2560,
+    "seconds": 7.882658208534122
+   }
+  },
+  "rapid": {
+   "overall": {
+    "n": 7680,
+    "passed": 61435,
+    "finished": 7678,
+    "seconds": 7.670464313039559
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.599372069351375
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20475,
+    "finished": 2558,
+    "seconds": 7.812759968897065
+   }
+  },
+  "steady": {
+   "overall": {
+    "n": 7680,
+    "passed": 61402,
+    "finished": 7666,
+    "seconds": 7.829218628759207
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40958,
+    "finished": 5118,
+    "seconds": 7.779584800791769
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20444,
+    "finished": 2548,
+    "seconds": 7.9289148342291265
+   }
+  },
+  "tabedge": {
+   "overall": {
+    "n": 7680,
+    "passed": 61437,
+    "finished": 7679,
+    "seconds": 7.840765726164242
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.77368457056582
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20477,
+    "finished": 2559,
+    "seconds": 7.97498046499344
+   }
+  },
+  "tabrace": {
+   "overall": {
+    "n": 7680,
+    "passed": 61425,
+    "finished": 7676,
+    "seconds": 7.75527944485305
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40952,
+    "finished": 5118,
+    "seconds": 7.685316531906933
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20473,
+    "finished": 2558,
+    "seconds": 7.895259972006386
+   }
+  },
+  "tabrapid": {
+   "overall": {
+    "n": 7680,
+    "passed": 61440,
+    "finished": 7680,
+    "seconds": 7.693686846705774
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.621026363689452
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20480,
+    "finished": 2560,
+    "seconds": 7.839007812738418
+   }
+  },
+  "tabwide": {
+   "overall": {
+    "n": 7680,
+    "passed": 61422,
+    "finished": 7675,
+    "seconds": 7.6385863220885835
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40955,
+    "finished": 5118,
+    "seconds": 7.5642526419938845
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20467,
+    "finished": 2557,
+    "seconds": 7.787369964921852
+   }
+  },
+  "tabwindow": {
+   "overall": {
+    "n": 7680,
+    "passed": 61433,
+    "finished": 7678,
+    "seconds": 7.79848658700075
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.7302480506710705
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20473,
+    "finished": 2558,
+    "seconds": 7.935070365737247
+   }
+  },
+  "wide": {
+   "overall": {
+    "n": 7680,
+    "passed": 61425,
+    "finished": 7676,
+    "seconds": 7.627770321825135
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.554977535735816
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20465,
+    "finished": 2556,
+    "seconds": 7.773583727450065
+   }
+  },
+  "window": {
+   "overall": {
+    "n": 7680,
+    "passed": 61437,
+    "finished": 7679,
+    "seconds": 7.796677953611051
+   },
+   "main": {
+    "n": 5120,
+    "passed": 40960,
+    "finished": 5120,
+    "seconds": 7.730703126918525
+   },
+   "long": {
+    "n": 2560,
+    "passed": 20477,
+    "finished": 2559,
+    "seconds": 7.928679169971247
+   }
+  }
+ },
+ "criterion": "gates, then finishes at 1.6 s, then gates and finishes at 2 s, then time among successes across both",
+ "decision": "The decision panels are select and expand. Screen and challenge are diagnostics. The transfers use joint settings, while separate selection gives each controller the same grid.",
+ "independent": {
+  "tunedppo": {
+   "name": "rapid",
+   "settings": {
+    "mix": 1.0,
+    "onset": 0.26,
+    "gain": 0.61,
+    "second": 0.9,
+    "tail": 0.18,
+    "cost": 0.0,
+    "kind": 1,
+    "age": 0.2,
+    "floor": 2.35,
+    "horizon": 2.45,
+    "contraction": 0.82,
+    "anchor_from": 0.12,
+    "anchor_width": 0.3,
+    "anchor_age": 0.3,
+    "anchor_ramp": 0.55,
+    "lateral": 0.68,
+    "miss": 0.3,
+    "saturation": 0.7,
+    "climb": true,
+    "cruise": 2.45,
+    "onset_cruise": 0.36,
+    "final": 0.0,
+    "straight": 0.0,
+    "progress": 0.56,
+    "terminal": 0.72,
+    "slack": 0.38,
+    "caution": 0.7
+   },
+   "order": [
+    "rapid",
+    "window",
+    "edge",
+    "steady",
+    "ceiling",
+    "race",
+    "tabrace",
+    "tabedge",
+    "tabrapid",
+    "tabwindow",
+    "lookup",
+    "tabwide",
+    "middle",
+    "wide",
+    "dtable"
+   ],
+   "arms": {
+    "ceiling": {
+     "overall": {
+      "n": 7680,
+      "passed": 61440,
+      "finished": 7680,
+      "seconds": 8.084992186166346
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 8.022635738085956
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20480,
+      "finished": 2560,
+      "seconds": 8.209705082327128
+     }
+    },
+    "dtable": {
+     "overall": {
+      "n": 7680,
+      "passed": 61428,
+      "finished": 7676,
+      "seconds": 8.034284780521205
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40958,
+      "finished": 5119,
+      "seconds": 7.986706380197652
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20470,
+      "finished": 2557,
+      "seconds": 8.129534616757521
+     }
+    },
+    "edge": {
+     "overall": {
+      "n": 7680,
+      "passed": 61440,
+      "finished": 7680,
+      "seconds": 8.01579557179163
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.9534609373658895
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20480,
+      "finished": 2560,
+      "seconds": 8.140464840643109
+     }
+    },
+    "lookup": {
+     "overall": {
+      "n": 7680,
+      "passed": 61432,
+      "finished": 7677,
+      "seconds": 8.074077761854932
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 8.013151364400983
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20472,
+      "finished": 2557,
+      "seconds": 8.196073520542543
+     }
+    },
+    "middle": {
+     "overall": {
+      "n": 7680,
+      "passed": 61423,
+      "finished": 7676,
+      "seconds": 7.980136792631184
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.940078125800937
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20463,
+      "finished": 2556,
+      "seconds": 8.060379505530582
+     }
+    },
+    "race": {
+     "overall": {
+      "n": 7680,
+      "passed": 61439,
+      "finished": 7679,
+      "seconds": 7.9127314743670905
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.846357421856373
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20479,
+      "finished": 2559,
+      "seconds": 8.045531454380717
+     }
+    },
+    "rapid": {
+     "overall": {
+      "n": 7680,
+      "passed": 61440,
+      "finished": 7680,
+      "seconds": 7.821311849914491
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.75098535520956
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20480,
+      "finished": 2560,
+      "seconds": 7.961964839324355
+     }
+    },
+    "steady": {
+     "overall": {
+      "n": 7680,
+      "passed": 61440,
+      "finished": 7680,
+      "seconds": 8.039136065356434
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.99115038625896
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20480,
+      "finished": 2560,
+      "seconds": 8.13510742355138
+     }
+    },
+    "tabedge": {
+     "overall": {
+      "n": 7680,
+      "passed": 61437,
+      "finished": 7679,
+      "seconds": 8.028035551546328
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.9655761730857195
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20477,
+      "finished": 2559,
+      "seconds": 8.153003123925505
+     }
+    },
+    "tabrace": {
+     "overall": {
+      "n": 7680,
+      "passed": 61437,
+      "finished": 7679,
+      "seconds": 7.9281963807155815
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.861402342095971
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20477,
+      "finished": 2559,
+      "seconds": 8.061836661189364
+     }
+    },
+    "tabrapid": {
+     "overall": {
+      "n": 7680,
+      "passed": 61434,
+      "finished": 7678,
+      "seconds": 7.851435271983782
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.780396483559161
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20474,
+      "finished": 2558,
+      "seconds": 7.993623933725007
+     }
+    },
+    "tabwide": {
+     "overall": {
+      "n": 7680,
+      "passed": 61424,
+      "finished": 7675,
+      "seconds": 7.796857978497732
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.724882810935378
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20464,
+      "finished": 2555,
+      "seconds": 7.941090016822292
+     }
+    },
+    "tabwindow": {
+     "overall": {
+      "n": 7680,
+      "passed": 61433,
+      "finished": 7678,
+      "seconds": 7.980054702756305
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.915873049385846
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20473,
+      "finished": 2558,
+      "seconds": 8.108518371738615
+     }
+    },
+    "wide": {
+     "overall": {
+      "n": 7680,
+      "passed": 61436,
+      "finished": 7678,
+      "seconds": 7.783298386916359
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40959,
+      "finished": 5119,
+      "seconds": 7.712936122288436
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20477,
+      "finished": 2559,
+      "seconds": 7.924050412172449
+     }
+    },
+    "window": {
+     "overall": {
+      "n": 7680,
+      "passed": 61440,
+      "finished": 7680,
+      "seconds": 7.974502609608074
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.9107617226429285
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20480,
+      "finished": 2560,
+      "seconds": 8.101984383538365
+     }
+    }
+   },
+   "criterion": "gates, then finishes at 1.6 s, then gates and finishes at 2 s, then time among successes across both",
+   "decision": "The decision panels are select and expand. Screen and challenge are diagnostics. The transfers use joint settings, while separate selection gives each controller the same grid."
+  },
+  "tunedmotion": {
+   "name": "race",
+   "settings": {
+    "mix": 1.0,
+    "onset": 0.26,
+    "gain": 0.61,
+    "second": 0.9,
+    "tail": 0.18,
+    "cost": 0.0,
+    "kind": 1,
+    "age": 0.2,
+    "floor": 2.35,
+    "horizon": 2.45,
+    "contraction": 0.82,
+    "anchor_from": 0.12,
+    "anchor_width": 0.3,
+    "anchor_age": 0.3,
+    "anchor_ramp": 0.55,
+    "lateral": 0.68,
+    "miss": 0.3,
+    "saturation": 0.7,
+    "climb": true,
+    "cruise": 2.45,
+    "onset_cruise": 0.36,
+    "final": 0.0,
+    "straight": 0.0,
+    "progress": 0.28,
+    "terminal": 0.58,
+    "slack": 0.38,
+    "caution": 0.7
+   },
+   "order": [
+    "race",
+    "ceiling",
+    "tabedge",
+    "window",
+    "tabwindow",
+    "tabrace",
+    "middle",
+    "edge",
+    "dtable",
+    "lookup",
+    "wide",
+    "tabwide",
+    "tabrapid",
+    "steady",
+    "rapid"
+   ],
+   "arms": {
+    "ceiling": {
+     "overall": {
+      "n": 7680,
+      "passed": 61434,
+      "finished": 7679,
+      "seconds": 7.885108735446804
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.818395508080721
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20474,
+      "finished": 2559,
+      "seconds": 8.018587330255064
+     }
+    },
+    "dtable": {
+     "overall": {
+      "n": 7680,
+      "passed": 61425,
+      "finished": 7675,
+      "seconds": 7.821633227904379
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40959,
+      "finished": 5119,
+      "seconds": 7.7725073290327655
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20466,
+      "finished": 2556,
+      "seconds": 7.920019564494281
+     }
+    },
+    "edge": {
+     "overall": {
+      "n": 7680,
+      "passed": 61419,
+      "finished": 7675,
+      "seconds": 7.817331598698122
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.7501621103845535
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20459,
+      "finished": 2555,
+      "seconds": 7.951933469604373
+     }
+    },
+    "lookup": {
+     "overall": {
+      "n": 7680,
+      "passed": 61418,
+      "finished": 7673,
+      "seconds": 7.87402124179943
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40959,
+      "finished": 5119,
+      "seconds": 7.808755619681005
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20459,
+      "finished": 2554,
+      "seconds": 8.004833583077511
+     }
+    },
+    "middle": {
+     "overall": {
+      "n": 7680,
+      "passed": 61422,
+      "finished": 7676,
+      "seconds": 7.76614057334405
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.724153325334191
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20462,
+      "finished": 2556,
+      "seconds": 7.850246484850494
+     }
+    },
+    "race": {
+     "overall": {
+      "n": 7680,
+      "passed": 61434,
+      "finished": 7679,
+      "seconds": 7.712848676680774
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.642390624247492
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20474,
+      "finished": 2559,
+      "seconds": 7.853819848411295
+     }
+    },
+    "rapid": {
+     "overall": {
+      "n": 7680,
+      "passed": 61427,
+      "finished": 7677,
+      "seconds": 7.625457859697699
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40953,
+      "finished": 5118,
+      "seconds": 7.554923799364955
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20474,
+      "finished": 2559,
+      "seconds": 7.766525980363185
+     }
+    },
+    "steady": {
+     "overall": {
+      "n": 7680,
+      "passed": 61424,
+      "finished": 7675,
+      "seconds": 7.826786969088576
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40955,
+      "finished": 5118,
+      "seconds": 7.776912856167208
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20469,
+      "finished": 2557,
+      "seconds": 7.926613214662124
+     }
+    },
+    "tabedge": {
+     "overall": {
+      "n": 7680,
+      "passed": 61431,
+      "finished": 7678,
+      "seconds": 7.828543892810978
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.760956057719886
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20471,
+      "finished": 2558,
+      "seconds": 7.963825251554678
+     }
+    },
+    "tabrace": {
+     "overall": {
+      "n": 7680,
+      "passed": 61424,
+      "finished": 7676,
+      "seconds": 7.727779445516497
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.656477539706975
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20464,
+      "finished": 2556,
+      "seconds": 7.870606424289877
+     }
+    },
+    "tabrapid": {
+     "overall": {
+      "n": 7680,
+      "passed": 61420,
+      "finished": 7676,
+      "seconds": 7.6528992984616675
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40955,
+      "finished": 5119,
+      "seconds": 7.579612231529372
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20465,
+      "finished": 2557,
+      "seconds": 7.799616739066448
+     }
+    },
+    "tabwide": {
+     "overall": {
+      "n": 7680,
+      "passed": 61430,
+      "finished": 7678,
+      "seconds": 7.592465485095605
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40956,
+      "finished": 5119,
+      "seconds": 7.51699159880778
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20474,
+      "finished": 2559,
+      "seconds": 7.743442751178987
+     }
+    },
+    "tabwindow": {
+     "overall": {
+      "n": 7680,
+      "passed": 61428,
+      "finished": 7677,
+      "seconds": 7.777979681388435
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.709126954246313
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20468,
+      "finished": 2557,
+      "seconds": 7.915846698583454
+     }
+    },
+    "wide": {
+     "overall": {
+      "n": 7680,
+      "passed": 61425,
+      "finished": 7676,
+      "seconds": 7.580000649211679
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40957,
+      "finished": 5119,
+      "seconds": 7.505672005289909
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20468,
+      "finished": 2557,
+      "seconds": 7.728803280512243
+     }
+    },
+    "window": {
+     "overall": {
+      "n": 7680,
+      "passed": 61428,
+      "finished": 7677,
+      "seconds": 7.773017451370913
+     },
+     "main": {
+      "n": 5120,
+      "passed": 40960,
+      "finished": 5120,
+      "seconds": 7.7040517564862965
+     },
+     "long": {
+      "n": 2560,
+      "passed": 20468,
+      "finished": 2557,
+      "seconds": 7.911110669129707
+     }
+    }
+   },
+   "criterion": "gates, then finishes at 1.6 s, then gates and finishes at 2 s, then time among successes across both",
+   "decision": "The decision panels are select and expand. Screen and challenge are diagnostics. The transfers use joint settings, while separate selection gives each controller the same grid."
+  }
+ }
+}

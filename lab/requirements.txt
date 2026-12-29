@@ -1,0 +1,6 @@
+numpy==2.3.5
+torch==2.6.0
+mujoco==3.3.7
+playwright==1.64.1
+pillow==11.1.0
+markdown-it-py==4.0.0

@@ -1,0 +1,25 @@
+{
+  "stage": "Final evaluation",
+  "manifest": "908e8c9d74963c0f33b6f34517ee7a56f7efe382e5a5760b6b1f27133dd5557d",
+  "note": "A session ended before control telemetry was saved. Both unfinished assignments were rerun in full with the original manifest. The saved prefixes match byte for byte, including the CSV header. Only the replacement files enter the scores. The times below are the spans between file creation and final writes, summed over workers. They omit setup and unfinished steps. They are separate from the elapsed time in compute.json.",
+  "repeatedStarts": 16384,
+  "writeSpanSeconds": 1540.7497349,
+  "records": [
+    {
+      "file": "races/oldpolicy-65.csv",
+      "fullSHA256": "0c31a8fb621aaef0d487be9efa16bfff35c24d682743fe8697a623d476e64c25",
+      "prefixBytes": 450168,
+      "prefixSHA256": "77d10173fb4c1da6940b6d01fa391b68e35c855af219b11c5e3d46abd05ec6d2",
+      "repeatedStarts": 8320,
+      "writeSpanSeconds": 773.4782173
+    },
+    {
+      "file": "races/oldpolicy-66.csv",
+      "fullSHA256": "975e51ef0d75419bb2f233cc242a710bd54d665f15fc6491255b1cb92f2b9d45",
+      "prefixBytes": 436380,
+      "prefixSHA256": "c1c2489abd0e5fb2a051c956f0985c6ee82202756a7f8e98d242cf114f3def3a",
+      "repeatedStarts": 8064,
+      "writeSpanSeconds": 767.2715176
+    }
+  ]
+}

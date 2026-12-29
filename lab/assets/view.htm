@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sightline / Crazyflie flight test</title>
+<link rel="stylesheet" href="hall.css"></head><body>
+<header><h1>Crazyflie flight test</h1><button id="info">Simulation notes</button></header>
+<main>
+<div class="layout">
+<div class="station">
+<div id="stage"><canvas id="hall" width="1280" height="720" tabindex="0" aria-label="3D training course. Drag to orbit. Arrow keys rotate and plus or minus zoom."></canvas>
+<div id="load" role="status">Loading the course…</div>
+</div>
+<div id="player">
+<button id="play">Play</button><button id="reset" aria-label="Restart flight">↺</button>
+<input id="time" type="range" min="0" max="2000" value="0" aria-label="Time in flight">
+<output id="clock">0.00 s</output>
+<button id="rate" aria-label="Playback speed">1×</button><button id="expand" aria-label="Enter full screen" title="Full screen">⛶</button>
+</div>
+<div id="readings"><span id="gates"></span><span id="vel"></span><span id="alt"></span><span id="status" role="status"></span></div>
+</div>
+<aside>
+<div class="tabs"><button id="replay">MuJoCo replay</button><button id="generate">New flight</button></div>
+<div id="saved">
+<label for="record">Test condition</label>
+<select id="record">
+<option value="film">Full race · 50% loss</option>
+<option value="restored">Gate 5 · extra frame at 4.6 s</option>
+<option value="vision">Camera on</option>
+<option value="loss20">20% frame loss</option>
+<option value="loss50">50% frame loss</option>
+<option value="loss80">80% frame loss</option>
+<option value="blind">Camera off</option>
+<option value="no_memory">Without tracking memory</option>
+<option value="transfer">Before camera training</option>
+<option value="instrumented">Original with exact gate data</option>
+</select>
+</div>
+<form id="builder" hidden>
+<div class="row"><label for="seed">Course seed</label><button id="random" type="button">Shuffle</button></div>
+<input type="number" min="0" max="99999999" value="6842" required step="1" id="seed">
+<div class="row"><label for="loss">Frame loss</label><output id="prob">20%</output></div>
+<input id="loss" type="range" min="0" max="100" value="20" step="5">
+<label for="pattern">Dropout pattern</label><select id="pattern"><option value="0">Random</option><option value="1">0.1 s off / 0.1 s on</option><option value="2">0.2 s off / 0.2 s on</option><option value="5">0.5 s off / 0.5 s on</option><option value="10">1 s off / 1 s on</option></select><div id="first" hidden><label for="phase">First interval</label><select id="phase"><option value="0">Camera off</option><option value="1">Camera on</option></select></div><label for="wind">Side push at 3.4 s</label>
+<div class="row"><select id="wind"><option value="0">None</option><option value="6">+6 m/s²</option><option value="-6">−6 m/s²</option><option value="9">+9 m/s²</option><option value="-9">−9 m/s²</option></select><button id="fly">Run flight</button></div>
+</form>
+<label for="angle">Camera view</label>
+<select id="angle"><option value="chase">Chase</option><option value="pilot">Onboard</option><option value="orbit">Orbit</option><option value="wide">Trackside</option></select>
+<label for="light">Lighting</label><select id="light"><option value="sun">Neutral gray</option><option value="cloud">Light gray</option><option value="late">Dark gray</option></select><p id="hint">Drag the scene to orbit. Scroll in orbit view to zoom.</p>
+<div class="row"><h2>Sensor pixels</h2><span>112 × 84</span></div>
+<canvas id="sensor" width="112" height="84" aria-label="Simulated camera mask used by the gate tracker"></canvas>
+<p id="detect"></p>
+</aside>
+</div>
+<section><div>
+<h2>How much can the camera miss?</h2>
+<p>Every 100 ms the camera gets a new chance to drop a frame. The pilot estimates where each ring is moving and keeps predicting between sightings.</p>
+<p>In the full race, 42 of 84 inputs are blank. Watch gate five on another course, then choose the extra frame replay to see what changes when the tracker gets one more image.</p>
+<button id="compare">Watch gate five</button></div>
+<div><table><caption>MuJoCo · 512 matched courses per condition</caption><thead><tr><th>Loss probability</th><th>Finishes</th><th>Median time</th></tr></thead><tbody id="data"></tbody></table><p>Median times include finishers only.</p></div>
+</section>
+</main>
+<dialog><button id="close">Close</button>
+<h2>Simulation notes</h2>
+<p>MuJoCo advances the quadrotor every 5 ms. The model includes motor lag, drag, variable thrust, crosswind and noisy state estimates. It starts airborne. Missing a ring ends the run. Gate crossings use a 10 cm clearance rule, without impact or rebound.</p>
+<p>The camera supplies an ideal colour mask of the rings. The tracker fits circles, estimates distance using a nominal radius and predicts motion. It also gets a gate counter. The pilot uses those estimates and its own motion to command tilt and thrust. PPO training started from a policy that knew exact gate positions.</p>
+<p>The orange ring marks the current target. Lighting only changes the replay. The 3D scene shows the flight. The sensor panel shows the actual input to the tracker. A blank mask can mean frame loss or no ring in view. The original instrumented policy bypasses the tracker.</p>
+<p>The 512-course comparison uses recorded MuJoCo simulations. Each periodic pattern starts with your chosen interval and alternates between a blank mask and a visible frame sequence. New flight runs the exported network and a separate JavaScript approximation locally. A push lasts 0.3 s. The course seed and settings repeat the same run.</p>
+<p>This is a simulated camera and a simplified aircraft. The model has no hardware connection.</p></dialog>
+<noscript>Enable JavaScript to open the flight viewer.</noscript>
+<script src="three.min.js"></script><script src="cad.js"></script><script src="flights.js"></script><script src="weights.js"></script><script src="pilot.js"></script><script src="gray.js"></script><script src="take.js"></script><script src="restored.js"></script><script src="viewer.js"></script>
+</body></html>

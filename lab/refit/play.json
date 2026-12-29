@@ -1,0 +1,237 @@
+{
+ "settings": {
+  "refit": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "motion": {
+   "new": {
+    "actor": "motion",
+    "observer": "learned",
+    "lag": -1,
+    "factor": 1.0,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": false,
+    "guard": false
+   }
+  },
+  "policy": {
+   "new": {
+    "actor": "policy",
+    "observer": "learned",
+    "lag": -1,
+    "factor": 1.0,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": false,
+    "guard": false
+   }
+  },
+  "old": {
+   "actor": "joint",
+   "observer": "shared",
+   "profile": "common",
+   "weight": 18.0,
+   "pace": "mild"
+  },
+  "oldmotion": {
+   "actor": "motion",
+   "observer": "shared",
+   "profile": "common",
+   "weight": 18.0,
+   "pace": "mild"
+  },
+  "oldpolicy": {
+   "actor": "policy",
+   "observer": "shared",
+   "profile": "common",
+   "weight": 18.0,
+   "pace": "normal"
+  },
+  "learned": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "history": {
+   "new": {
+    "actor": "joint",
+    "observer": "history",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "shared": {
+   "new": {
+    "actor": "joint",
+    "observer": "shared",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "original": {
+   "new": {
+    "actor": "joint",
+    "observer": "original",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "nobrake": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": -1,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": false,
+    "guard": true
+   }
+  },
+  "immediate": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": 0,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "nominal": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 0.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "standard": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": 4,
+    "factor": 1.0,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": false
+   }
+  },
+  "guard": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "free": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 18.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": false
+   }
+  },
+  "noend": {
+   "new": {
+    "actor": "joint",
+    "observer": "learned",
+    "lag": 4,
+    "factor": 1.75,
+    "weight": 0.0,
+    "scale": 1.0,
+    "lo": 0.24,
+    "high": 0.44,
+    "stale_only": true,
+    "guard": true
+   }
+  },
+  "mpc": {
+   "earlier": "mpc"
+  },
+  "reliable": {
+   "earlier": "reliable"
+  },
+  "ppoactor": {
+   "earlier": "ppoactor"
+  },
+  "bpttactor": {
+   "earlier": "bpttactor"
+  },
+  "jointactor": {
+   "earlier": "jointactor"
+  }
+ },
+ "manifest": "53fd809d52be0c8e433f5e9b1cbaf20d086517081c8320b11ca5e168cda10171"
+}

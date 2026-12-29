@@ -1,0 +1,184 @@
+{
+ "machine": "Intel Core i5-12500H, Windows, PyTorch 2.6.0+cpu, JAX 0.4.33",
+ "flightRuntime": {
+  "python": "3.11.6",
+  "mujoco": "3.3.7",
+  "torch": "2.6.0+cpu",
+  "numpy": "1.26.4",
+  "physics": "037d88e79229c6f12b140eaef6789f33c6a165f1bf52e21059ad266da77f27c4",
+  "mujocoDLL": "39265b4f1fb76d9dd624d1ecf9d0cce69ada18aef08c3154eeda3647b32c2cd6"
+ },
+ "counts": {
+  "joint": {
+   "observer": 699079,
+   "readout": 89682,
+   "gain": 3797,
+   "error": 110714,
+   "student": 109903,
+   "actor": 52035,
+   "full": 1079324,
+   "observerWithReadout": 792558,
+   "pace": 14114
+  },
+  "motion": {
+   "observer": 699079,
+   "readout": 89682,
+   "gain": 3797,
+   "error": 110714,
+   "student": 109903,
+   "actor": 52035,
+   "full": 1079324,
+   "observerWithReadout": 792558,
+   "pace": 14114
+  },
+  "policy": {
+   "observer": 699079,
+   "readout": 89682,
+   "gain": 3797,
+   "error": 110714,
+   "student": 109903,
+   "actor": 52035,
+   "full": 1079324,
+   "observerWithReadout": 792558,
+   "pace": 14114
+  }
+ },
+ "training": {
+  "steps": 24000,
+  "train": 220718,
+  "stop": 54973,
+  "original": 2825484,
+  "extra": 4929816,
+  "changed": 271750,
+  "pairs": 275691,
+  "forks": 2542,
+  "flips": 17,
+  "greater5": 47080,
+  "correct": 35387,
+  "baseline": 33914,
+  "seconds": 7646.704984199954,
+  "cpu": 6948.234375,
+  "branches": {
+   "train": {
+    "pairs": 220718,
+    "changed": 217468,
+    "flips": 13
+   },
+   "stop": {
+    "pairs": 54973,
+    "changed": 54282,
+    "flips": 4
+   }
+  },
+  "byActor": {
+   "joint": {
+    "steps": 8000,
+    "train": 73177,
+    "stop": 18233,
+    "original": 936909,
+    "extra": 1633799,
+    "changed": 90204,
+    "pairs": 91410,
+    "forks": 843,
+    "flips": 3,
+    "greater5": 15677,
+    "correct": 11704,
+    "baseline": 11261,
+    "seconds": 2421.703667599999,
+    "cpu": 2280.03125,
+    "branches": {
+     "train": {
+      "pairs": 73177,
+      "changed": 72194,
+      "flips": 3
+     },
+     "stop": {
+      "pairs": 18233,
+      "changed": 18010,
+      "flips": 0
+     }
+    }
+   },
+   "motion": {
+    "steps": 8000,
+    "train": 73428,
+    "stop": 18298,
+    "original": 940153,
+    "extra": 1638616,
+    "changed": 90708,
+    "pairs": 91726,
+    "forks": 844,
+    "flips": 6,
+    "greater5": 15676,
+    "correct": 11960,
+    "baseline": 11439,
+    "seconds": 2452.7775406999863,
+    "cpu": 2288.71875,
+    "branches": {
+     "train": {
+      "pairs": 73428,
+      "changed": 72573,
+      "flips": 4
+     },
+     "stop": {
+      "pairs": 18298,
+      "changed": 18135,
+      "flips": 2
+     }
+    }
+   },
+   "policy": {
+    "steps": 8000,
+    "train": 74113,
+    "stop": 18442,
+    "original": 948422,
+    "extra": 1657401,
+    "changed": 90838,
+    "pairs": 92555,
+    "forks": 855,
+    "flips": 8,
+    "greater5": 15727,
+    "correct": 11723,
+    "baseline": 11214,
+    "seconds": 2772.223775899969,
+    "cpu": 2379.484375,
+    "branches": {
+     "train": {
+      "pairs": 74113,
+      "changed": 72701,
+      "flips": 6
+     },
+     "stop": {
+      "pairs": 18442,
+      "changed": 18137,
+      "flips": 2
+     }
+    }
+   }
+  }
+ },
+ "development": {
+  "training": 503.4261389999883,
+  "selection": 175.61153669998748,
+  "starts": 2304,
+  "repeatedTraining": "joint-62"
+ },
+ "selection": {
+  "workerSeconds": 8213.87419030018,
+  "starts": 96000
+ },
+ "races": {
+  "elapsed": 48962.52830239938,
+  "cpuSeconds": 40607.640625,
+  "decisions": 65491270,
+  "blocks": 6800,
+  "starts": 870400
+ },
+ "scope": [
+  "This study reuses the earlier observation and policy networks. Only the pace head is trained here.",
+  "Elapsed seconds are summed across workers. They are distinct from process CPU seconds.",
+  "The prior development pilot is counted separately. The first joint fit repeats it and is still one fit.",
+  "Measure only collection, training, candidate evaluation and scoring. No graphics, integrity checks or archive builds.",
+  "A repeated course with a new method is a new start. The total number of test layouts is unchanged."
+ ]
+}

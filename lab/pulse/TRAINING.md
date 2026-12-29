@@ -1,0 +1,19 @@
+# Comparing actions from a common history
+
+I tried to learn when to increase the forward request of a racing pilot. The first test was on separate courses with the joint residual at seed 62. It finished 768 of 768 and saved 197 ms on average. The comparison that simply accelerated at every eligible opportunity missed seven flights. The data and decision rule are in ../tempo/RESULT.md and ../tempo/DESIGN.md. I made the following training choices before reading the race results for the three studies that are still running.
+
+## What changes
+
+Use the observation model, policy weights, terminal solver, conditional reaction brake and guarded pace setting of refit for three actor lineages. Joint uses the event and motion gradients. Motion uses the controller updated through differentiable dynamics. Policy uses the PPO update. Each gets its own new network on its own flights. For all three I fix the baseline used for gathering decisions to the **same** guarded setting. The prior selection for each actor may have chosen a different alternative. I will score those previous choices separately.
+
+The extra network predicts the effect of changing a single action that lasts two ticks. The code in tempo/branch.py reuses the earlier counterfactual simulator, including the motor history and the state of the noisy circle tracker. Branches change what can be seen after the first action. The network never sees either branch score at deployment. It can use age, hidden gate estimates, current vehicle state, the nominal request and estimates from the next two crossings. Its output is a recommendation about **forward** input, followed by the same actuator checks. It has no new visual input and gives no additional information to the detector.
+
+The papers behind this experiment are linked in ../tempo/DESIGN.md. A particular concern is that all the comparisons used to fit the network are local. For example, [Green et al., §3](https://arxiv.org/pdf/2606.27348#page=5) address the different reward scales of generated tracks when deciding which tasks to train on. I instead make a within-course comparison on the exact same past and train on all scheduled tracks. The task and command limits differ from theirs. Here a counterfactual branch lasts 1.6 s, a typical lap about seven. In flight the pilot can intervene repeatedly. Only a complete race measures that effect.
+
+## Replication
+
+Use seeds 62–66 for each of the three lineages. For each fit use 16 training and four stopping blocks of 128 courses. The starting course and perturbation signs use the same generator settings for the three actors within a seed. Their visited states and number of live decisions may differ. Separate weights, separate data collection, the same layout IDs and initialization within a seed. Compare the first joint run to the one already measured in development. Require exact agreement on all tensors, the selected weights and the loss curve. Keep the compute in both places. It still contributes just one fit.
+
+Use 1,600 updates per fit, 256 decisions with replacement per update, the learning rate schedule and Huber objective in tempo/fit.py and its same 96 and 64 hidden units. The minimum loss over the 16 full stopping evaluations selects the step. Break ties in favor of the earlier step. Test scoring will use separate code and race simulator. No duration, nominal speed, true gate properties, future observations, seed or course identifier is exposed to the pilot. The stopping data also has no overlap with the new development, validation or test blocks. I check every course identifier before fitting.
+
+These 15 fits are a controlled comparison of adapting the three lineages. The training advantage of extra development on the joint actor remains. A head trained from an existing PPO update uses counterfactual labels. I keep that hybrid separate from PPO itself and from the earlier vision or feature studies in the cited literature.

@@ -1,0 +1,9 @@
+# Selection of feedback coefficients
+
+Each of the three actor families has the same number of candidates. Start with 17 commands and include the initial coefficients from the end of the first 18-step optimization, and the four trained checkpoints after 8, 16, 24 and 32 new updates. Also run the old validation-selected coefficients in the new planner, a speed change of +0.08 on the forward-bias parameter before the new optimization, and the final checkpoint with a neural 90th-percentile error estimate instead of the lookup. See candidates.py for the full list.
+
+Use eight blocks of 128 previously unused first conditions per training seed, shared by all three actors. Three blocks have 2 m/s with a 1.6 s outage and each other speed or blackout in split.GRID has one block. That gives 1,920 main-condition starts and 5,120 total validation starts per setting. Pool the five seeds and select one profile per method for all seeds. Maximize main-condition gates, then finishes. For ties, maximize total gates then finishes. Further ties prefer shorter mean time on the successful flights in the main condition, then all conditions, then lexicographic profile. Save all eight results. The 2,048-layout confirmation set remains unseen until both selection exercises are over.
+
+## Why keep all four checkpoints?
+
+The completed development grid in development.csv uses one 128-layout block per fit at each of two blackout lengths. These are diagnostics, and each fit sees a different block at each length. In the main 1.6 s condition the joint controller at update 24 was 0.1245 s faster on average than its initial coefficients. Both finished all 640 starts. The final update at 32 was a little faster again and lost a flight. At 2 s the joint controller missed two flights at step 24 and the motion-only controller missed none. I kept the original eight candidates for each family. I did not use the diagnostic results to pick a checkpoint.

@@ -1,0 +1,215 @@
+.figure {
+  scroll-margin-top: 22px;
+  margin: 30px 0 34px;
+}
+.paper {
+  --fg: #101214;
+  --rule: #c5cacd;
+  --select: #085fb9;
+  background: #fff;
+  color: var(--fg);
+  color-scheme: light;
+  font: 14px/1.38 Arial, Helvetica, sans-serif;
+  letter-spacing: normal;
+  font-variant-numeric: tabular-nums;
+  padding: 0 11px 9px;
+  border: 1px solid #d4d8da;
+  border-radius: 4px;
+}
+.paper svg {
+  display: block;
+  width: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  fill: #000;
+  text-anchor: middle;
+  font-size: 14.5px;
+}
+.figure .paper button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  font: inherit;
+  color: inherit;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  padding: 0 7px;
+  min-height: 36px;
+  background: none;
+  cursor: pointer;
+}
+.figure .paper :is(button, input, .unit):focus-visible {
+  outline: 2px solid var(--select);
+  outline-offset: 1px;
+}
+.figure .paper button:hover {color: var(--select)}
+.modes {
+  display: flex;
+  justify-content: space-around;
+  align-items: stretch;
+  gap: 5px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--rule);
+}
+.figure .modes button {
+  font-size: 14px;
+  gap: 7px;
+  padding-block: 11px 9px;
+  margin: 0 0 -1px;
+  border-bottom: 2px solid transparent;
+}
+.figure .modes button[aria-pressed="true"] {border-color: currentColor}
+.modes button span {font-weight: 700}
+.panels {
+  display: grid;
+  grid-template-columns: 330fr 319fr;
+  align-items: start;
+  min-height: 338px;
+}
+.map {min-width:0;align-self: center}
+.zoom {
+  align-self: stretch;
+  margin: 4px 3px 5px 8px;
+  padding: 0 0 4px 15px;
+  border-left: 1px dashed #a4a8ad;
+  min-width: 0;
+}
+.figure .focusTitle button.compare {
+  min-height: 32px;
+  color: var(--select);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 13px;
+  padding: 0 3px;
+  font-weight: 400;
+  white-space: nowrap;
+}
+.figure .focusTitle button.compare:hover {color: #00376c}
+.focusTitle {
+  display:flex;
+  justify-content:center;
+  gap: 10px;
+  align-items:center;
+  min-height:32px;
+  margin: 0 0 4px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 15px;
+}
+.explain {
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 9px 0 0;
+  text-wrap: pretty;
+}
+.unit {cursor: pointer}
+.unit:hover .area, .unit:focus-visible .area {stroke: var(--select); stroke-width: 2}
+.stepper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  font-size: 14px;
+}
+.figure .stepper button {width: 40px; font-size: 19px}
+.figure .stepper button svg {width: 12px}
+.stepper span {margin-left: 8px}
+.scrub {
+  margin-top: 7px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 6px 5px 0 11px;
+  border-top: 1px solid var(--rule);
+}
+.scrub output {min-width: 4ch; text-align: center}
+.figure .scrub button {
+  min-width: 86px;
+  color: var(--select);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.scale {flex: 1; position: relative; height: 38px; margin: 0 7.5px}
+.scale::before {
+  content: "";
+  position: absolute;
+  height: 1px;
+  background: #343b40;
+  left: 0;
+  width: 100%;
+  top: calc(50% - .5px);
+}
+.outage {
+  display: block;
+  position: absolute;
+  height: 16px;
+  top: calc(50% - 8px);
+  background-color: #54648040;
+  border-inline: 1px solid #475066;
+}
+.figure .scale input {
+  position: relative;
+  display: block;
+  cursor: pointer;
+  margin: 0 -7.5px;
+  padding: 0;
+  appearance: none;
+  background: transparent;
+  height: 100%;
+  width: calc(100% + 15px);
+}
+.scale input::-webkit-slider-thumb {
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  background: var(--select);
+  border-radius: 50%;
+  border: 1px solid #ffffff;
+}
+.scale input::-moz-range-thumb {
+  width: 13px;
+  height: 13px;
+  background: var(--select);
+  border-radius: 50%;
+  border: 1px solid #ffffff;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .zoom svg {animation: enter .23s ease-out}
+  .unit .area {transition: stroke .18s ease, stroke-width .18s ease}
+}
+@keyframes enter { from {opacity: .55} to {opacity:1} }
+@media (max-width: 700px) {
+  .paper {padding-inline: 6px}
+  .modes {gap: 0;margin-bottom: 8px}
+  .figure .modes button {padding-inline: 4px;gap: 5px;font-size: 13px;line-height:1.2}
+  .panels {grid-template-columns: minmax(0,1fr); justify-items:center; min-height: 0}
+  .map {width: min(100%, 360px)}
+  .zoom {
+    width: min(100%, 362px);
+    border-left: 0;
+    border-top: 1px dashed #a4a8ad;
+    margin: 6px 0 0;
+    padding: 8px 3px 0;
+    min-height: 315px;
+  }
+  .zoom svg {margin: 0 auto; max-width: 300px}
+  .explain {min-height: 5.8em; font-size: 14px; padding-inline: 6px}
+  .scrub {gap:6px;padding-inline:5px 0}
+  .figure .scrub button {min-width: 78px;padding-inline:2px}
+}
+@media (max-width: 369px) {
+  .figure .modes button {flex-direction:column;gap:3px;padding-inline:2px}
+  .zoom {min-height: 306px}
+}
+@media print {
+  .modes button[aria-pressed="false"], .stepper, .scrub {display:none}
+  .paper {border:0; padding:0}
+}

@@ -1,0 +1,114 @@
+{
+  "course": 652559464,
+  "seed": 63,
+  "camera_off_s": [
+    2.9,
+    4.5
+  ],
+  "camera_hz": 10,
+  "forecast_radius_m": 0.75,
+  "forecast_trace_sha256": "8f37f712e069432b8e3620536b07292e509d75000636c545783efba6a29dd449",
+  "duration_s": 7.025,
+  "frame_count_200Hz": 1406,
+  "finish_order": 5117,
+  "successful_races": 10233,
+  "starts": 10240,
+  "fit_count": 5,
+  "layouts": 2048,
+  "controller": "pulse",
+  "model": {
+    "pulse": {
+      "actor": "joint",
+      "source": "guarded",
+      "forward": "learned",
+      "room": true,
+      "turn": true
+    }
+  },
+  "results_sha256": "cd23afb1b1d93267ba8087b25774750e4ed52e328815ebbde0dbefa6f8f26c6a",
+  "flight_sha256": "99fd7bf2193437ff98bb4a9e0bfd022902ecd2d6595ac5e314754f1a6bb1ec3d",
+  "test_sha256": "908e8c9d74963c0f33b6f34517ee7a56f7efe382e5a5760b6b1f27133dd5557d",
+  "forced_training_change": {
+    "video": "Decision.mp4",
+    "replay": "Decision.html",
+    "playback_speed": 0.3333333333333333,
+    "type": "forced intervention during training",
+    "course": 548819060,
+    "fit": 62,
+    "gate": 6,
+    "start_s": 5.1,
+    "duration_s": 0.2,
+    "added_input": 0.3400000035762787,
+    "camera_age": 1.1000001430511475,
+    "clock_s": [
+      6.2343709,
+      5.9654585
+    ],
+    "clearance_m": [
+      -0.0256381,
+      0.3915882
+    ],
+    "would_apply": false,
+    "case_sha256": "f388f0ab57076c4e6fd3ef91a5c51c989443da5ae3945205c9318efc2162aa53"
+  },
+  "earlier_recovery": {
+    "video": "Recovery.mp4",
+    "course": 1510692256,
+    "fit": 66,
+    "peak": 2,
+    "blackout_s": [
+      2,
+      6
+    ],
+    "first_change_s": 4.2,
+    "failed_s": 5.39,
+    "finished_s": 9.685,
+    "traces_sha256": "c2258af0e427c209e53e2ed737f6dde73251cb2c2290dbac3fe4963ebfa020ea"
+  },
+  "files": {
+    "Architecture.pdf": "b56922c63ffe4a6231aaa110b9c0a6ca6fbdfae3b1fae0bf47c43fc2892a45a6",
+    "Architecture.svg": "6ec5c7a2b4cd0fcc81ab2d48fc6e8d60fc4c25a0379b0c0f9a55184ad7882d15",
+    "Race.mp4": "44a7f6cfb2fff05dc1433f6d5e9b9a5f5d6f46e5bf427f90dafbe54264827d6c",
+    "Recovery.mp4": "412d59c527ab7a9831c6af1e9f3abc0a86cd8534d25fbb935ed123b890cb8617",
+    "Compare.html": "7f1c01df4ec81b1987d5563810752e4c4793bac47caddaa81b1da02293fec271",
+    "Results.csv": "57aa3439423d2369be1b0dc5d0a27c043ffd138fda6a561e7a9f0d961b25f466",
+    "Recount.zip": "bd91d7e6454a28b03718b4e1bc6a1a3e552bf61fc0927f7ce541d3c1decd15c3",
+    "Cyberwave.zip": "fb3b54bcef9d219eb07dc8edfbece9e64c4819bb2e94c00868aa6d17b35c7b1d",
+    "Fly.zip": "a2e36469f578bce97382aa9026ead67b28e35a8159f41484d3d01fd9e4ebff3a",
+    "Fit.zip": "3226313746ea6e1d6060845eae23436c9a633ffd756082d2e3ac93a0aa5546ad",
+    "Decision.html": "57337c80606e9e089386d0b1935ed2a78a35fd2d7094e5cf358a74cbac757bc5",
+    "Miss.html": "cf42643a30aa80796a4ab13ad45e5c8a908652829ca2c08faf1c6e4b3d4fa24d",
+    "Decision.mp4": "54f8c7058cf7997fba99124a3e5420589d0606ea413d6efe3118137bea3cb36f",
+    "Flight.html": "ba3f11eacc6919a217adcf93ac36acc8841d1dac4dbbc606695bc177f522bded",
+    "Figures.zip": "2c4cbe13e4f54bc2ccc92c8e4d83abb0ce4e517ce8e3ef300531da10127d0d5c",
+    "Onboard.mp4": "3e20748483c48c04d737a4a57db799d568cc6d11d915a5abd0a42e05c616f83c"
+  },
+  "onboard": {
+    "file": "Onboard.mp4",
+    "panels": [
+      "chase",
+      "simulated onboard view"
+    ],
+    "width": 1080,
+    "height": 1440,
+    "fps": 60,
+    "frames": 442,
+    "camera_off_inclusive_frames": [
+      174,
+      269
+    ],
+    "forecast": "Same 75 cm annotation as Race.mp4. No image feedback from this render.",
+    "pitch_rad": 0.19,
+    "vertical_fov_degrees": 90,
+    "record_sha256": "9d3509896bc22255492e419d6d09776c86e05da5f4ee9e1513b69e074b1ec1e5"
+  },
+  "stills": {
+    "file": "Flight.html",
+    "from": "Race.mp4",
+    "count": 71,
+    "interval_frames": 6,
+    "first_frame": 0,
+    "format": "WebP",
+    "mask_label_disagreements": 0
+  }
+}

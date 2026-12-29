@@ -1,0 +1,237 @@
+{
+ "draws": 5000,
+ "boot": 601118,
+ "seeds": [
+  62,
+  63,
+  64,
+  65,
+  66
+ ],
+ "ticks": [
+  3,
+  9,
+  15,
+  21,
+  27,
+  33,
+  39,
+  45
+ ],
+ "joint": {
+  "n": 5118,
+  "stale": 1064,
+  "different": 949,
+  "mean": 5.7077868843604085,
+  "affectedMean": 30.782353292051184,
+  "better": 671,
+  "worse": 158,
+  "saved": 0,
+  "lost": 0,
+  "ci": [
+   4.431735045483519,
+   7.121562612849378
+  ],
+  "bySeed": [
+   {
+    "n": 1024,
+    "stale": 211,
+    "different": 182,
+    "mean": 4.51979649796853,
+    "affectedMean": 25.430063812746013,
+    "better": 115,
+    "worse": 39,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1024,
+    "stale": 212,
+    "different": 190,
+    "mean": 7.187977482288992,
+    "affectedMean": 38.73941548349436,
+    "better": 147,
+    "worse": 23,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1024,
+    "stale": 212,
+    "different": 193,
+    "mean": 5.466990510773316,
+    "affectedMean": 29.006208720372413,
+    "better": 135,
+    "worse": 34,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1022,
+    "stale": 212,
+    "different": 194,
+    "mean": 5.6263751452877635,
+    "affectedMean": 29.639976280845843,
+    "better": 140,
+    "worse": 30,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1024,
+    "stale": 217,
+    "different": 190,
+    "mean": 5.737635778180567,
+    "affectedMean": 30.922837036088957,
+    "better": 134,
+    "worse": 32,
+    "saved": 0,
+    "lost": 0
+   }
+  ]
+ },
+ "motion": {
+  "n": 5119,
+  "stale": 1082,
+  "different": 969,
+  "mean": 4.400716974423921,
+  "affectedMean": 23.247956854567644,
+  "better": 674,
+  "worse": 166,
+  "saved": 0,
+  "lost": 0,
+  "ci": [
+   3.5266359056568506,
+   5.34757241312297
+  ],
+  "bySeed": [
+   {
+    "n": 1024,
+    "stale": 218,
+    "different": 190,
+    "mean": 4.470122905214184,
+    "affectedMean": 24.09160976283855,
+    "better": 134,
+    "worse": 34,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1023,
+    "stale": 216,
+    "different": 193,
+    "mean": 4.321237741438478,
+    "affectedMean": 22.904799012909645,
+    "better": 132,
+    "worse": 31,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1024,
+    "stale": 217,
+    "different": 190,
+    "mean": 4.215693481602885,
+    "affectedMean": 22.720369079796594,
+    "better": 129,
+    "worse": 32,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1024,
+    "stale": 212,
+    "different": 200,
+    "mean": 4.678983957675167,
+    "affectedMean": 23.956397863296854,
+    "better": 147,
+    "worse": 31,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1024,
+    "stale": 219,
+    "different": 196,
+    "mean": 4.317469169750428,
+    "affectedMean": 22.556573621553255,
+    "better": 132,
+    "worse": 38,
+    "saved": 0,
+    "lost": 0
+   }
+  ]
+ },
+ "policy": {
+  "n": 5119,
+  "stale": 1098,
+  "different": 965,
+  "mean": 5.045026742528628,
+  "affectedMean": 26.76216776684357,
+  "better": 660,
+  "worse": 175,
+  "saved": 0,
+  "lost": 0,
+  "ci": [
+   4.088105005496516,
+   6.091156475721621
+  ],
+  "bySeed": [
+   {
+    "n": 1024,
+    "stale": 219,
+    "different": 203,
+    "mean": 4.925162995980106,
+    "affectedMean": 24.844171960017874,
+    "better": 140,
+    "worse": 35,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1024,
+    "stale": 222,
+    "different": 195,
+    "mean": 5.165540830949663,
+    "affectedMean": 27.125711850730536,
+    "better": 140,
+    "worse": 36,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1023,
+    "stale": 214,
+    "different": 187,
+    "mean": 5.205086887356892,
+    "affectedMean": 28.474887089658296,
+    "better": 127,
+    "worse": 35,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1024,
+    "stale": 225,
+    "different": 192,
+    "mean": 5.148045972867123,
+    "affectedMean": 27.456245188624653,
+    "better": 131,
+    "worse": 32,
+    "saved": 0,
+    "lost": 0
+   },
+   {
+    "n": 1024,
+    "stale": 218,
+    "different": 188,
+    "mean": 4.781453334224542,
+    "affectedMean": 26.043660714074104,
+    "better": 122,
+    "worse": 37,
+    "saved": 0,
+    "lost": 0
+   }
+  ]
+ }
+}
