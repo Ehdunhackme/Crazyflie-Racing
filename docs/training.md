@@ -1,5 +1,18 @@
 # Training and evaluation
 
+## Downloads
+
+Each of these runs on its own. Extract the archive and open the included instructions.
+
+| Task | Download | Where to start |
+| --- | --- | --- |
+| Fly a new course | [fly.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/fly.zip) | [Build the simulator](#fly-a-new-course) |
+| Train on 14,531 pairs of flights | [train-pace.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/train-pace.zip) | Run `python learn.py` with CPU PyTorch |
+| Recount 870,400 starts | [recount.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/recount.zip) | Run `python check.py` with Python 3.11 or later |
+| Replay the recorded poses in Cyberwave | [cyberwave-replay.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/cyberwave-replay.zip) | Follow [PLAYGROUND.md](../cyberwave/PLAYGROUND.md) |
+
+The [results folder](../results/) has the five CSV tables. For the full training data and checkpoints, use the [seven experiment archives](#reproduce-the-full-experiments) below.
+
 ## Train the pace network
 
 From the repository root, with Python 3.11 and CPU PyTorch installed, run
@@ -35,13 +48,13 @@ The checkout includes the simulator, training and evaluation code, replay weight
 
 | Archive | Contents |
 | --- | --- |
-| experiments.zip | Simulator, training sources, baseline experiments and Table I |
-| policies.zip | Weights for the comparison controllers |
-| training-tracks.zip | Original forecast training observations |
-| confirmation.zip | Paired command updates and Table II |
-| crossgate.zip | Shared observations and Table III |
-| refit.zip | Gate radius and braking study, Table IV |
-| pulse.zip | Pace training pairs, decision tests and Table V |
+| [experiments.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/experiments.zip) | Simulator, training sources, baseline experiments and Table I |
+| [policies.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/policies.zip) | Weights for the comparison controllers |
+| [training-tracks.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/training-tracks.zip) | Original forecast training observations |
+| [confirmation.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/confirmation.zip) | Paired command updates and Table II |
+| [crossgate.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/crossgate.zip) | Shared observations and Table III |
+| [refit.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/refit.zip) | Gate radius and braking study, Table IV |
+| [pulse.zip](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/download/v1.0.0/pulse.zip) | Pace training pairs, decision tests and Table V |
 
 From that directory, start with [the experiment guide](../lab/README.md). Follow the [actor](../lab/branches/PROTOCOL.md), [gate](../lab/crossgate/PROTOCOL.md), [refit](../lab/refit/PROTOCOL.md) and [pace](../lab/pulse/README.md) instructions in order. Run `python -m pulse.audit --full` to check the extracted results. Use a fresh working copy for retraining so the recorded files stay intact.
 

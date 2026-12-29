@@ -6,7 +6,7 @@ https://github.com/user-attachments/assets/6f892532-33f6-4647-ac6b-f4f6d2d769cf
 
 Same course, same controller. The first lap took 6.295 s with continuous vision. I switched the camera off for 1.6 s in the second lap, which took 7.025 s. The blue circle marks the predicted gate position at crossing. I synthesized the rotor sound from the four motor thrusts recorded in MuJoCo at 200 Hz.
 
-[1080p video](Racing.mp4) · [Training code](docs/training.md) · [Results](Results.csv) · [Checkpoints and data](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/tag/v1.0.0)
+[1080p video](Racing.mp4) · [Training code](docs/training.md#train-the-pace-network) · [Results](results/) · [Downloads](docs/training.md#downloads) · [Full release](https://github.com/Ehdunhackme/Crazyflie-Racing/releases/tag/v1.0.0)
 
 ## Run it
 
