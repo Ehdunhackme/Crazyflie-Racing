@@ -46,3 +46,16 @@ The checkout includes the simulator, training and evaluation code, replay weight
 From that directory, start with [the experiment guide](../lab/README.md). Follow the [actor](../lab/branches/PROTOCOL.md), [gate](../lab/crossgate/PROTOCOL.md), [refit](../lab/refit/PROTOCOL.md) and [pace](../lab/pulse/README.md) instructions in order. Run `python -m pulse.audit --full` to check the extracted results. Use a fresh working copy for retraining so the recorded files stay intact.
 
 The full study needs extra dependencies and compute. DreamerV3 uses a [pinned upstream checkout](https://github.com/danijar/dreamerv3/tree/e01491fad6434b2245a3b8ca201dd7faedcc458c) and its own JAX environment. The small exercise and offline replays do not need JAX, a drone or a cloud account.
+
+## Rebuild the motor audio
+
+From the repository root, with NumPy, SciPy and FFmpeg installed, run
+
+```sh
+python lab/motor_audio.py track.wav
+ffmpeg -i Racing.mp4 -i track.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -movflags +faststart race-audio.mp4
+```
+
+[The trace](../lab/motor_trace.csv) contains elapsed seconds, speed in m/s and the four motor thrusts in newtons every 5 ms. Both laps use course 652559464 and policy seed 63. The second lap starts at 7 s in the video. The camera blackout affects the observations only.
+
+I used [Bitcraze’s bench measurements](https://www.bitcraze.io/documentation/repository/crazyflie-firmware/master/functional-areas/pwm-to-thrust/) to convert each thrust to an estimated shaft speed. The fixture weighed all four motors together, so I look up four times each motor’s thrust. The [synthesizer](../lab/motor_audio.py) integrates each shaft speed to get its phase. The strongest tone is twice the shaft frequency for a two-blade propeller. Air noise, harmonics, reflections and stereo placement are approximations. The clip contains no audio recorded from a physical Crazyflie.
